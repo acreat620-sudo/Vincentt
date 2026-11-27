@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beyond the Lines | John-Vincent P. Gutib</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #081b29;
+    color: #f2f5f7;
+    line-height: 1.7;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0b2638;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #55d6be;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #55d6be;
+}
+
+.hero {
+    min-height: 85vh;
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:
+    linear-gradient(90deg, rgba(8,27,41,.96), rgba(8,27,41,.65)),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1600")
+    center/cover;
+}
+
+.tag {
+    color: #55d6be;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.1;
+    max-width: 750px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #55d6be;
+}
+
+.hero p {
+    max-width: 620px;
+    color: #c5d2da;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #55d6be;
+    color: #081b29;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    width: fit-content;
+}
+
+section {
+    padding: 85px 10%;
+}
+
+.section-label {
+    color: #55d6be;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: #bdcbd4;
+    max-width: 850px;
+    font-size: 17px;
+}
+
+.advocacy {
+    background: #0d293b;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.card {
+    padding: 28px;
+    background: #14364a;
+    border: 1px solid #285064;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #55d6be;
+}
+
+.card .number {
+    font-size: 30px;
+    color: #55d6be;
+}
+
+.card h3 {
+    margin: 12px 0;
+}
+
+.card p {
+    color: #bdcbd4;
+    font-size: 14px;
+}
+
+.quote {
+    text-align: center;
+    background: #55d6be;
+    color: #081b29;
+    padding: 75px 12%;
+}
+
+.quote h2 {
+    font-size: clamp(25px, 4vw, 40px);
+}
+
+.quote p {
+    font-style: italic;
+}
+
+.action {
+    text-align: center;
+}
+
+.action p {
+    color: #bdcbd4;
+    max-width: 700px;
+    margin: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #06141f;
+    color: #8297a5;
+    font-size: 13px;
+}
+
+footer strong {
+    color: #55d6be;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BEYOND THE LINES.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#advocacy">Advocacy</a>
+        <a href="#action">Mission</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="tag">MY PERSONAL ADVOCACY</div>
+    <h1>BEYOND THE <span>LINES.</span></h1>
+    <p>
+        Mapping more than just places.
+        Creating safer communities, protecting our land,
+        and building a better future through Geodetic Engineering.
+    </p>
+    <a href="#about" class="btn">Explore My Advocacy</a>
+</div>
+
+<section class="about" id="about">
+    <div class="section-label">01 — WHO I AM</div>
+    <h2>A Future Geodetic Engineer</h2>
+    <p>
+        I am <strong>John-Vincent P. Gutib</strong>, a Geodetic
+        Engineering student who believes that every point on a map
+        represents something valuable. Behind every coordinate,
+        boundary, and measurement is a community, a livelihood,
+        and a future worth protecting.
+        <br><br>
+        My advocacy is to promote awareness of the importance of
+        Geodetic Engineering and how it contributes to society.
+        I believe that accurate spatial information is not just
+        about measurements; it is about making informed decisions
+        that can improve people's lives.
+    </p>
+</section>
+
+<section class="advocacy" id="advocacy">
+    <div class="section-label">02 — WHAT I STAND FOR</div>
+    <h2>My Advocacy: Mapping for a Better Tomorrow</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="number">01</div>
+            <h3>Safer Communities</h3>
+            <p>
+                Supporting hazard mapping and identifying
+                vulnerable areas to help communities prepare
+                for natural disasters.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="number">02</div>
+            <h3>Land Rights Protection</h3>
+            <p>
+                Promoting accurate land surveys and boundaries
+                to help prevent property disputes and protect
+                land ownership.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="number">03</div>
+            <h3>Environmental Protection</h3>
+            <p>
+                Using mapping and geospatial technologies to
+                monitor natural resources and support
+                sustainable development.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="number">04</div>
+            <h3>Smart Communities</h3>
+            <p>
+                Encouraging the use of GIS, GPS, and modern
+                surveying technologies for better planning
+                and community development.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<div class="quote">
+    <h2>"Every coordinate has a purpose.
+    Every map tells a story."</h2>
+    <p>— John-Vincent P. Gutib</p>
+</div>
+
+<section class="action" id="action">
+    <div class="section-label">03 — MY COMMITMENT</div>
+    <h2>Small Measurements. Greater Impact.</h2>
+    <p>
+        As a future Geodetic Engineer, I want to use my knowledge
+        and skills not only to measure the Earth, but also to
+        contribute to a society where land is respected,
+        communities are safer, and development is sustainable.
+        <br><br>
+        My goal is to become part of a generation of professionals
+        who use science, technology, and accurate information
+        to make a meaningful difference.
+    </p>
+    <br>
+    <a href="#home" class="btn">Back to Top ↑</a>
+</section>
+
+<footer>
+    <p>Created by <strong>John-Vincent P. Gutib</strong></p>
+    <p>Geodetic Engineering | Mapping a Better Future</p>
+    <p>© 2026 — Personal Advocacy Project</p>
+</footer>
+
+</body>
+</html>
